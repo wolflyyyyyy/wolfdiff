@@ -1,0 +1,37 @@
+{
+  "id": "field-notes-v1",
+  "roots": {
+    "A": "A",
+    "B": "B"
+  },
+  "pages": [
+    {
+      "id": "home",
+      "label": "山野手记",
+      "paths": {
+        "A": "index.html",
+        "B": "index.html"
+      },
+      "items": [
+        {
+          "id": "title",
+          "label": "把刊名换成这一期的标题",
+          "target": "h1"
+        },
+        {
+          "id": "read",
+          "label": "把阅读入口移到封面上",
+          "targets": {
+            "A": "#read",
+            "B": "#start"
+          }
+        },
+        {
+          "id": "time",
+          "label": "目录里增加阅读时间",
+          "target": ".chapters"
+        }
+      ]
+    }
+  ]
+}
